@@ -6,7 +6,7 @@ description: Executable run plan raising an Elixir project's test coverage to a 
 # nrp-coverage-campaign
 
 Drives a test-coverage campaign from baseline to a numeric goal, wave by wave, with
-every measurement parked as evidence. The manifest (`plan.yaml`, `noizu.run-plan/v1`)
+every measurement parked as evidence. The manifest (`plan.yaml`, `nrp.run-plan/v1`)
 is normative — this file orients; the runner executes from the manifest.
 
 ## The campaign shape (30 seconds)
@@ -57,4 +57,4 @@ is normative — this file orients; the runner executes from the manifest.
 
 > For the manifest schema, see **run-planner** (`references/plan-manifest-spec.md`).
 > For the DB-clone recipe and measurement-integrity root causes, see the campaign
-> memory cluster (`npl-coverage-campaign-recipe`, `npl-coverage-measurement-integrity`).
+> campaign engineering notes (coverage recipe and measurement-integrity root causes).

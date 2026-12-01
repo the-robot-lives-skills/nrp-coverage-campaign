@@ -1,4 +1,4 @@
-schema: noizu.run-plan/v1
+schema: nrp.run-plan/v1
 name: nrp-coverage-campaign
 title: Coverage Campaign (waves to a numeric goal)
 description: >-
@@ -14,13 +14,13 @@ changelog:
   - version: 0.1.0
     date: 2026-09-16
     changes:
-      - "initial draft — authored from the NPL coverage-campaign recipe (W1-W4, 12.0% -> 84.6%) and measurement-integrity root causes"
+      - "initial draft — authored from a prior coverage-campaign (W1-W4, 12.0% -> 84.6%) and measurement-integrity root causes"
 
 x-sources: >-
-  Authored from memory: npl-coverage-campaign-recipe (worktree/deps symlink, template-clone
+  Authored from memory: coverage-campaign-recipe (worktree/deps symlink, template-clone
   DB rule, MIX_TEST_PARTITION scripts/coverage.sh, one-BEAM-per-worktree),
-  npl-coverage-campaign-75pct + npl-coverage-campaign-complete (wave structure, wave-merge-point
-  measurement, zero-features-removed ruling), npl-coverage-measurement-integrity (dev-env
+  coverage-campaign-75pct + coverage-campaign-complete (wave structure, wave-merge-point
+  measurement, zero-features-removed ruling), coverage-measurement-integrity (dev-env
   CodeReloader purge poison; canonical coverage.sh; backup cover/excoveralls.json),
   n4a-worktree-env-corrections (deps symlink target, template staleness, no git add -A),
   worktree-stale-local-develop-base (fork from origin ref, not local), pgrep-poller-self-match
@@ -72,7 +72,7 @@ inputs:
     default: "backend"
     dest: run_context.app_dir
   - id: db_prefix
-    ask: "Test DB name prefix (e.g. noizu_prompt_lingua_test)?"
+    ask: "Test DB name prefix (e.g. app_coverage_test)?"
     from: user
     required: true
     dest: run_context.db_prefix

@@ -30,7 +30,7 @@ excoveralls reports and a full campaign report as evidence at every step.
 | `wave_count` | no (default `4`) | number of test-writing waves |
 | `partitions_per_wave` | no (default `4`) | partition DBs / test clusters per wave |
 | `app_dir` | no (default `backend`) | subdirectory holding `mix.exs` and `scripts/coverage.sh` ("" if repo root) |
-| `db_prefix` | yes | test DB name prefix (e.g. `noizu_prompt_lingua_test`) |
+| `db_prefix` | yes | test DB name prefix (e.g. `app_coverage_test`) |
 | `db_template` | yes | Liquibase-complete template DB the partitions clone from |
 | `db_user` | yes | psql role used to clone DBs |
 | `db_host` | no (default `localhost`) | Postgres host |
